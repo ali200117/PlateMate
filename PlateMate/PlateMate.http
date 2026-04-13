@@ -1,0 +1,6 @@
+@PlateMate_HostAddress = http://localhost:5220
+
+GET {{PlateMate_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
